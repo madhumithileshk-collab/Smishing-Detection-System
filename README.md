@@ -1,53 +1,104 @@
-SmishGuard: AI-Powered SMS Phishing Detection
-Overview
-SmishGuard is a cutting-edge solution designed to protect users from SMS-based phishing attacks (smishing). Using advanced natural language processing and machine learning algorithms, the system analyzes incoming messages to identify and flag potential threats in real-time.
-Features
+# Smishing Detection System
 
-Real-time SMS Analysis: Instantly scans and evaluates incoming SMS messages
-High Accuracy Detection: Identifies sophisticated phishing attempts with exceptional precision
-User-friendly Interface: Clean, intuitive dashboard to monitor and manage detected threats
-Detailed Threat Reports: Provides comprehensive analysis of why messages were flagged
-Continuous Learning: Improves detection capabilities over time with new data
+A machine learning-based web application designed to identify suspicious SMS messages and detect potential smishing (SMS phishing) attempts.
 
-Technology Stack
+## Project Overview
 
-Frontend: HTML5, CSS3
-Backend: Python, Flask
-AI Components:
+Smishing Detection System analyzes SMS messages and classifies them into two categories:
 
-Natural Language Processing for text analysis
-Deep Learning for pattern recognition
-Machine Learning algorithms for classification
+- **Ham:** Normal SMS message.
+- **Smish:** Suspicious SMS message that may contain phishing attempts.
 
+The application provides a simple web interface where users can enter a message and view the prediction result.
 
+## Features
 
-Installation
-bashCopy# Clone the repository
-git clone https://github.com/yourusername/smishguard.git
+- SMS message classification.
+- Machine learning-based prediction.
+- Text preprocessing.
+- TF-IDF feature extraction.
+- User-friendly web interface.
+- Support and About pages.
 
-# Navigate to the project directory
-cd smishguard
+## Technologies Used
 
-# Install required dependencies
-pip install -r requirements.txt
+- Python
+- Flask
+- TensorFlow
+- Scikit-learn
+- NumPy
+- Pandas
+- HTML
+- CSS
+- JavaScript
 
-# Run the application
+## Project Structure
+
+```text
+Smishing-Detection-System/
+│
+├── app.py
+├── smish_model.h5
+├── smish_model_backup.h5
+├── tfidf_vec.pkl
+├── smishproject.py.py
+├── smsdataset
+├── README.md
+│
+├── static/
+│   ├── smish.css
+│   └── WhatsApp Image 2025-04-11 at 14.38.27.jpeg
+│
+└── templates/
+    ├── web.html
+    ├── about.html
+    ├── support.html
+    ├── C.html
+    └── result.html
+```
+
+## How to Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/madhumithileshk-collab/Smishing-Detection-System.git
+```
+
+2. Open the project folder.
+
+3. Install the required dependencies:
+
+```bash
+pip install Flask==2.3.3 numpy==1.23.5 pandas==1.5.3 scikit-learn==1.6.1 tensorflow==2.16.1 nltk==3.8.1
+```
+
+4. Run the application:
+
+```bash
 python app.py
-Usage
+```
 
-Launch the application using the installation instructions above
-Navigate to http://localhost:5000 in your web browser
-Upload SMS data or connect to SMS feed for real-time analysis
-View detection results and threat assessments on the dashboard
+5. Open your browser and visit:
 
-Future Improvements
+```text
+http://127.0.0.1:5000
+```
 
-Mobile application integration
-API for third-party service integration
-Enhanced visualization of threat patterns
-Support for additional languages
+## How It Works
 
-Contributing
-Contributions are welcome! Please feel free to submit a Pull Request.
-License
-This project is licensed under the MIT License - see the LICENSE file for details.
+1. User enters an SMS message.
+2. The application preprocesses the input text.
+3. TF-IDF converts the text into numerical features.
+4. The trained machine learning model analyzes the features.
+5. The application displays the prediction as Ham or Smish.
+
+## Developer
+
+**Mithilesh K**
+
+GitHub: https://github.com/madhumithileshk-collab
+
+## Disclaimer
+
+This project is developed for educational purposes. Its predictions are not guaranteed to identify every phishing message correctly.
